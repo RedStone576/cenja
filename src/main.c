@@ -2,5 +2,5 @@
 
 int main(void)
 {
-	return ui_run();
+    return ui_run();
 }

@@ -1,3 +1,5 @@
+.RECIPEPREFIX := >
+
 CC ?= cc
 CFLAGS ?= -std=c11 -Wall -Wextra
 CPPFLAGS ?= -Isrc
@@ -10,10 +12,10 @@ OBJ = $(SRC:.c=.o)
 all: cenja
 
 cenja: $(OBJ)
-	$(CC) $(LDFLAGS) -o $@ $(OBJ) $(LDLIBS)
+>$(CC) $(LDFLAGS) -o $@ $(OBJ) $(LDLIBS)
 
 run: cenja
-	./cenja
+>./cenja
 
 clean:
-	rm -f $(OBJ) cenja
+>rm -f $(OBJ) cenja

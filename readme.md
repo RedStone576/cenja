@@ -2,6 +2,8 @@
 
 Read as senja, meaning dusk, but really i wrote this at 4AM UTC+7.
 
+The "C" is for Cecilia, and C.
+
 Basically a CLI file explorer for your notes. In a calendar grid view.
 
 ```
